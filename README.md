@@ -28,7 +28,7 @@ My typical workflow is:
 
 An interactive background built with **Pygame**, **TensorFlow**, and **multithreading**. The application predicts guitar chords in real time and dynamically changes the visual background according to the predicted chord.
 
-[![Watch the demo](https://img.youtube.com/vi/O-QPPLyBehk/maxresdefault.jpg)](https://youtu.be/O-QPPLyBehk)k
+[![Watch the demo](https://img.youtube.com/vi/O-QPPLyBehk/maxresdefault.jpg)](https://youtu.be/O-QPPLyBehk)
 
 ---
 
